@@ -10,8 +10,12 @@
 
 ---
 ### Play Loop
-* [[Summary|Loop_Summary]]
-    * [[Temp]]
+<details open>
+  <summary><b>[[Summary|Loop_Summary]]</b></summary>
+  <ul>
+    <li>[[Temp]]</li>
+  </ul>
+</details>
 * [[Home|Loop_Home]]
     * [[Temp]]
 * [[Room]]
