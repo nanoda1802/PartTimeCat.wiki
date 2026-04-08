@@ -4,7 +4,8 @@
 ---
 
 ### Packages
-* [[네트워크 관련|Packages_Network]]
+* [[네트워크|Packages_Network]]
+* [[외부|Packages_External]]
 ---
 ### Play Loop
 * [[Overview]]
