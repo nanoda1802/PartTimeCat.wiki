@@ -2,13 +2,13 @@
 
 - 멀티플레이 구현 코어 패키지
 - 추후 `Relay`, `Lobby` 등 유니티 UGS(Unity Gaming Services) 부가 기능과의 호환성을 고려하여 채택
-
+- - -
 ### Multiplayer Samples Utilities
 
 - 클라이언트 주도(Client-Authoritative) 동기화에 필요한 커스텀 컴포넌트 제공 패키지 (`ClientNetworkTransform`, `ClientNetworkAnimator`)
 - 네트워크 지연에 의한 플레이어의 조작 불편을 최소화하기 위해 채택 
 - 단, 물리 및 점수 산정 등 서버의 검증이 중요한 로직에선 사용하지 않음
-
+- - -
 ### Multiplayer Play Mode
 
 - 에디터 환경에서의 네트워크 기능 테스트를 지원하는 패키지
