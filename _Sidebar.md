@@ -1,6 +1,6 @@
 ### Overview
 [[Home]]
-* [[Desc]]
+[[Desc]]
 
 ---
 ### Packages
