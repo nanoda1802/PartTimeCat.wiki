@@ -1,4 +1,4 @@
-<details>
+<details open>
   <summary><h3 style="display: inline;">Overview</h3></summary>
   <ul>
     <li>[[Home]]</li>
@@ -6,9 +6,9 @@
   </ul>
 </details>
 
-<hr>
+<div style="border-top: 1px solid #e1e4e8; margin: 8px 0;"></div>
 
-<details>
+<details open>
   <summary><h3 style="display: inline;">Packages</h3></summary>
   <ul>
     <li>[[Network|Packages_Network]]</li>
@@ -17,7 +17,7 @@
   </ul>
 </details>
 
-<hr>
+<div style="border-top: 1px solid #e1e4e8; margin: 8px 0;"></div>
 
 <details>
   <summary><h3 style="display: inline;">Play Loop</h3></summary>
@@ -30,7 +30,7 @@
   </ul>
 </details>
 
-<hr>
+<div style="border-top: 1px solid #e1e4e8; margin: 8px 0;"></div>
 
 <details>
   <summary><h3 style="display: inline;">Assets</h3></summary>
