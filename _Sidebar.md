@@ -11,7 +11,7 @@
 ### Play Loop
 * [[Summary|Loop_Summary]]
     * [[Temp]]
-* [[Home]]
+* [[Home|Loop_Home]]
     * [[Temp]]
 * [[Room]]
     * [[Temp]]
