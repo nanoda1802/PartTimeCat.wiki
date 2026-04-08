@@ -1,61 +1,41 @@
-### Overview
-<ul>
-  <li>[[Home]]</li>
-</ul>
-<ul>
-  <li>[[Desc]]</li>
-</ul>
-
----
-### Packages
-
-<ul>
-  <li>[[Network|Packages_Network]]</li>
-</ul>
-<ul>
-  <li>[[External|Packages_External]]</li>
-</ul>
-<ul>
-  <li>[[Unity Registry|Packages_UnityRegistry]]</li>
-</ul>
-
----
-### Play Loop
-
 <details>
-  <summary><b>[[Summary|Loop_Summary]]</b></summary>
+  <summary><h3 style="display: inline;">Overview</h3></summary>
   <ul>
-    <li>[[Temp]]</li>
-  </ul>
-</details>
-<details>
-  <summary><b>[[Home|Loop_Home]]</b></summary>
-  <ul>
-    <li>[[Temp]]</li>
-  </ul>
-</details>
-<details>
-  <summary><b>[[Room]]</b></summary>
-  <ul>
-    <li>[[Temp]]</li>
-  </ul>
-</details>
-<details>
-  <summary><b>[[Stage]]</b></summary>
-  <ul>
-    <li>[[Temp]]</li>
-  </ul>
-</details>
-<details>
-  <summary><b>[[Result]]</b></summary>
-  <ul>
-    <li>[[Temp]]</li>
+    <li>[[Home]]</li>
+    <li>[[Desc]]</li>
   </ul>
 </details>
 
----
-### Assets
+<hr>
 
-<ul>
-  <li>[[Temp]]</li>
-</ul>
+<details>
+  <summary><h3 style="display: inline;">Packages</h3></summary>
+  <ul>
+    <li>[[Network|Packages_Network]]</li>
+    <li>[[External|Packages_External]]</li>
+    <li>[[Unity Registry|Packages_UnityRegistry]]</li>
+  </ul>
+</details>
+
+<hr>
+
+<details>
+  <summary><h3 style="display: inline;">Play Loop</h3></summary>
+  <ul>
+    <li>[[Summary|Loop_Summary]]</li>
+    <li>[[Home|Loop_Home]]</li>
+    <li>[[Room|Loop_Summary]]</li>
+    <li>[[Stage|Loop_Summary]]</li>
+    <li>[[Result|Loop_Summary]]</li>
+  </ul>
+</details>
+
+<hr>
+
+<details>
+  <summary><h3 style="display: inline;">Assets</h3></summary>
+  <ul>
+    <li>[[Temp]]</li>
+    <li>[[Temp]]</li>
+  </ul>
+</details>
