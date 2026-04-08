@@ -1,5 +1,5 @@
 ### Description
-* [[개요|Project_Overview]]
+* [[Overview|Project_Overview]]
 
 ---
 ### Packages
@@ -9,7 +9,7 @@
 
 ---
 ### Play Loop
-* [[개요|Loop_Overview]]
+* [[Summary|Loop_Summary]]
     * [[Temp]]
 * [[Home]]
     * [[Temp]]
