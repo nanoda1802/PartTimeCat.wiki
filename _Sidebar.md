@@ -5,9 +5,7 @@
 
 ### Packages
 * [[Temp]]
-
 ---
-
 ### Play Loop
 * [[Overview]]
     * [[Temp]]
@@ -19,8 +17,6 @@
     * [[Temp]]
 * [[Result]]
     * [[Temp]]
-
 ---
-
 ### Assets
 * [[Temp]]
