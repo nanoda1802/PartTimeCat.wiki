@@ -15,9 +15,9 @@
   <ul>
     <li>[[Summary|Loop_Summary]]</li>
     <li>[[Home|Loop_Home]]</li>
-    <li>[[Room|Loop_Summary]]</li>
-    <li>[[Stage|Loop_Summary]]</li>
-    <li>[[Result|Loop_Summary]]</li>
+    <li>[[Room|Loop_Room]]</li>
+    <li>[[Stage|Loop_Stage]]</li>
+    <li>[[Result|Loop_Result]]</li>
   </ul>
 <hr>
 <h3 style="display: inline;">Assets</h3>
