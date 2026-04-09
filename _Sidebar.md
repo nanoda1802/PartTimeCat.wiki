@@ -18,6 +18,10 @@
     <li>[[Room|Loop_Room]]</li>
     <li>[[RoomUI|Loop_Room_UI]]</li>
     <li>[[Stage|Loop_Stage]]</li>
+    <li>[[Stage_Player|Loop_Stage_Player]]</li>
+    <li>[[Stage_Item|Loop_Stage_Item]]</li>
+    <li>[[Stage_Table|Loop_Stage_Table]]</li>
+    <li>[[Stage_UI|Loop_Stage_UI]]</li>
     <li>[[Result|Loop_Result]]</li>
   </ul>
 <hr>
