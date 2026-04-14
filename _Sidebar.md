@@ -14,7 +14,7 @@
 <h3 style="display: inline;">Play Loop</h3>
   <ul>
     <li>[[Summary|Loop_Summary]]</li>
-    <li>[[Home|Loop_Home]]</li>
+    <li>[[Home|Home_Desc]]</li>
     <li>[[Room|Loop_Room]]</li>
     <li>[[RoomUI|Loop_Room_UI]]</li>
     <li>[[Stage|Loop_Stage]]</li>
