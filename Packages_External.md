@@ -1,7 +1,7 @@
 ### <a href="https://vcontainer.hadashikick.jp/" target="_blank">VContainer</a>
 
 - DI(Dependency Injection) 컨테이너 지원 라이브러리
-- `GetComponent`, `Find` 등 MonoBehaviour 의존적인 참조 방식 개선
+- `GetComponent`, `Find` 등 MonoBehaviour 종속적인 참조 방식 개선
 - LifetimeScope 기반으로 디버깅 경로를 일원화
 	- 특정 영역에 속한 모든 오브젝트들의 의존성 일괄 관리
 - - -
