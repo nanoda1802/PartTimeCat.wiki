@@ -13,10 +13,10 @@
 ## Home Scene
 1. [[장면 소개]]
 2. [[주요 스크립트]]
-    - [[Scope]]
-    - [[Logic 요소]]
-    - [[View 요소]]
-
+    - [[HomeScope]]
+    - [[RoomConnector]]
+    - [[HomeAvatar]]
+    - [[HomeView]]
 
 ## Room Scene
 1. [[장면 소개]]
