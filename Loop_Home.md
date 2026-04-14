@@ -1,7 +1,34 @@
-# Home: 초기 진입 및 네트워크 접속
+# Home Scene 소개
 
-본 문서는 프로젝트의 `Home` 씬에서 발생하는 초기 진입, 네트워크 접속, 그리고 아바타 관리 로직에 대해 설명합니다.
+> [!NOTE] 
+> - Home 씬은 사용자가 게임에 처음 접속했을 때 마주하는 초기 화면입니다.
+> - CayAway 프로젝트의 **Entry Scene**이자, 네트워크 **세션 진입점** 역할을 담당합니다. 
 
+## 1. 주요 기능
+
+- 방 생성 및 참가를 통한 네트워크 세션 접속
+- 플레이어 아바타 변경, 닉네임 설정
+
+## 2. 구조 및 설계 (임시)
+View 담당 HomeView, DialogPop, QuickMenu
+Logic 담당 RoomConnector 
+서로 의존 X 
+Message 기반 소통
+
+HomeScope 기준 의존성 관리
+
+## 3. 주요 스크립트
+### HomeScope
+- Home 씬 소속 스크립트들의 의존성 등록 및 관리
+- LifetimeScope 상속 (VContainer 링크)
+#### 주요 의존성
+- `IButtonAction<T>` 구현체 :  `Quick Menu` 버튼 클릭 시 실행될 액션 목록
+	- RenameAction, CustomizeAction, SettingsActions, …
+- `MessageBroker<T>` : Home 씬 스크립트 간 주고 받을 메세지들의 중개자
+	- 방 생성 및 참여 요청 : CreateRoomRequest, JoinRoomRequest
+	- 팝업 UI 제어 : PopUpMessage, PopDownMessage, DialogMessage
+	- 플레이어 설정 변경 : AvatarMessage, RenameMessage
+- - -
 ## 1. Home 씬 개요
 `Home` 씬은 사용자가 게임에 처음 접속했을 때 마주하는 초기 화면입니다. 이 씬에서는 주로 다음 기능들을 제공합니다:
 - 방 생성 및 참여를 통한 네트워크 세션 접속
