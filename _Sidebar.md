@@ -15,7 +15,7 @@
   <ul>
     <li>[[Summary|Loop_Summary]]</li>
     <li>[[Home|Home_Desc]]</li>
-    <li>[[Room|Loop_Room]]</li>
+    <li>[[Room|Room_Desc]]</li>
     <li>[[RoomUI|Loop_Room_UI]]</li>
     <li>[[Stage|Loop_Stage]]</li>
     <li>[[Stage_Player|Loop_Stage_Player]]</li>
