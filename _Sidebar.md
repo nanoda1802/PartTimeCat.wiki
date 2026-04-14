@@ -21,9 +21,13 @@
 ## Room Scene
 1. [[장면 소개|Room_Intro]]
 2. [[주요 스크립트|Room_Scripts]]
-    - [[Scope]]
-    - [[Logic 요소]]
-    - [[View 요소]]
+    - [[RoomScope]]
+    - [[RoomSyncer]]
+    - [[RoomMemberSyncer]]
+    - [[RoomMember]]
+    - [[RoomDisconnector]]
+    - [[PointSwapper]]
+    - [[UI 요소들]]
 
 ## Stage Scene
 1. [[장면 소개]]
