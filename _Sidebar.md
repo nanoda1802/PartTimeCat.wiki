@@ -11,16 +11,16 @@
 2. [[스크립트 구조]]
 
 ## Home Scene
-1. [[장면 소개]]
-2. [[주요 스크립트]]
+1. [[장면 소개|Home_Intro]]
+2. [[주요 스크립트|Home_Scripts]]
     - [[HomeScope]]
     - [[RoomConnector]]
     - [[HomeAvatar]]
     - [[HomeView]]
 
 ## Room Scene
-1. [[장면 소개]]
-2. [[주요 스크립트]]
+1. [[장면 소개|Room_Intro]]
+2. [[주요 스크립트|Room_Scripts]]
     - [[Scope]]
     - [[Logic 요소]]
     - [[View 요소]]
