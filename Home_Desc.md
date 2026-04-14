@@ -12,18 +12,18 @@
 - 플레이어 아바타 변경, 닉네임 설정
 
 ## 1-2. 구조 및 설계 (임시)
-- View 담당 HomeView, DialogPop, QuickMenu
-- Logic 담당 RoomConnector 
-- 서로 의존 X 
-- Message 기반 소통
+
+- 작성 예정
 
 # 2. 주요 스크립트
 ## 2-1. HomeScope
+
 > [!NOTE] 
 > - Home 씬 소속 스크립트들의 의존성을 등록하고 관리하는 클래스입니다.
 > - VContainer의 `LifetimeScope`를 상속받아 구현했습니다.
 
 ### 주요 의존성
+
 - `IButtonAction<T>` 구현체 :  Quick Menu 버튼 클릭 시 실행될 액션 목록
 	- RenameAction, CustomizeAction, SettingsActions, …
 - `MessageBroker<T>` : Home 씬 스크립트 간 주고 받을 메세지들의 중개자
@@ -32,11 +32,13 @@
 	- 플레이어 설정 변경 : AvatarMessage, RenameMessage
 
 ## 2-2. RoomConnector
+
 > [!NOTE] 
 > - 플레이어의 네트워크 세션 참가 로직을 담당하는 클래스입니다. (Host 또는 Client)
 > - Netcode for GameObjects의 `NetworkBehaviour`를 상속받아 구현했습니다.
 
 ### 구현 사항
+
 - **방 생성**
     - `CreateRoomRequest` 메시지를 수신했을 때 동작
     - Host로서 세션에 진입 `NetworkManager.StartHost()`
@@ -54,21 +56,25 @@
     - `NetworkManager.OnConnectionEvent`와 `NetworkManager.DisconnectReason` 활용
 
 ## 2-3. HomeView
+
 > [!NOTE] 
 > - 현재 씬의 핵심 UI 요소들을 관리하는 클래스입니다.
 > - `MonoBehaviour`를 상속받았고, Canvas 오브젝트에 부착했습니다.
 
 ### 구현 사항
+
 - Button 이벤트 핸들러 등록 관리 (Create 버튼, Join 버튼)
     - 선택된 버튼에 맞는 타입의 메세지 구조체 Publish
 - 화면에 동적 요소 추가하기 위한 루프성 Tween
 
 ## 2-4. HomeAvatar
+
 > [!NOTE] 
 > - 아바타, 닉네임 등 플레이어 상태 갱신을 시각화하기 위한 클래스입니다.
 > - `MonoBehaviour`를 상속받았고, HomeAvatar 오브젝트에 부착했습니다.
 
 ### 구현 사항
+
 - **플레이어 상태 갱신**
     - `AvatarMessage` 메세지를 수신했을 때 동작
     - PlayerStatus의 AvatarIndex 필드에 메세지의 정보 기록
