@@ -37,7 +37,7 @@
 	- 스테이지 모드 전환 : SwitchModeRequest, SwitchModeRespond
 	- 스테이지 선택 : SelectStageRequest, SelectStageRespond
 	- 참여자의 준비 상태 전환 : SwitchReadyRequest, SwitchReadyRespond
-	- 참여자 정보 UI 제어 : ShowRoomMemberCardMessage, HideMemberCardMessage, MoveMemberCardMessage, UpdateMemberNameMessage
+	- 참여자 정보 UI 제어 : ShowMemberCardMessage, HideMemberCardMessage, MoveMemberCardMessage, UpdateMemberNameMessage
 
 ## 2-2. RoomSyncer
 
