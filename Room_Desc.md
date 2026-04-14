@@ -70,10 +70,6 @@
 >	- `Mode` : StageMode 타입 (enum)
 >	- `StageIndex` : int 타입
 
-> [!CAUTION]
-> - 모든 NetworkVariable은 기존 값과 같은 경우 갱신하지 않는 방어 코드를 작성했습니다. (불필요한 대역폭 소모 방지)
-> - NetworkVariable은 매 Tick 마다 변화를 체크하고, 값이 변한 경우 동기화 패킷을 발송하기 때문입니다.
-
 ### 구현 사항
 
 - **세션 초기 동기화**
@@ -101,6 +97,9 @@
 	- 갱신된 프로퍼티에 따라 SwitchModeRespond 또는 SelectStageRespond 메세지 발송
 	- 메세지 수신한 RoomView의 UI 요소들이 각자 view value를 갱신
 
+> [!CAUTION]
+> - 모든 상태 갱신 로직은 기존 값과 같은 경우에 대한 방어 코드를 포함합니다. (불필요한 대역폭 소모 방지)
+> - NetworkVariable은 매 Tick 마다 변화를 체크하고, 값이 변한 경우 동기화 패킷을 발송하기 때문입니다.
 
 ## 2-3. RoomMember
 
