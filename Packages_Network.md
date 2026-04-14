@@ -5,7 +5,8 @@
 - - -
 ### <a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop/tree/main/Packages/com.unity.multiplayer.samples.coop" target="_blank">Multiplayer Samples Utilities</a>
 
-- 클라이언트 주도(Client-Authoritative) 동기화에 필요한 커스텀 컴포넌트 제공 패키지 (`ClientNetworkTransform`, `ClientNetworkAnimator`)
+- 클라이언트 주도(Client-Authoritative) 동기화에 필요한 커스텀 컴포넌트 제공 패키지 
+    - `ClientNetworkTransform`, `ClientNetworkAnimator`
 - 네트워크 지연에 의한 플레이어의 조작 불편을 최소화하기 위해 채택 
 - 단, 물리 및 점수 산정 등 서버의 검증이 중요한 로직에선 사용하지 않음
 - - -
