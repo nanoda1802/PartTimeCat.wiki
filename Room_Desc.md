@@ -62,7 +62,7 @@
 > - Netcode 라이브러리에서 지원하는 동기화 전략 중 하나
 > - 제너릭 타입 제약이 존재
 
-> **SelectedStageInfo 구조체**
+> **`SelectedStageInfo`**
 > - **인터페이스**
 > 	- `INetworkSerializable` : 커스텀 네트워크 데이터를 위한 직렬화 인터페이스
 > 	- `IEquatable<T>` : 변수의 Dirty State 체크를 위한 Equals() 구현 인터페이스
