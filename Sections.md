@@ -1,7 +1,7 @@
 ## 1. 요약
 
 > [!NOTE] 
-> - RoomView에 속한 하위 UI 그룹들을 구현한 클래스입니다.
+> - RoomView에 속한 하위 UI 그룹을 구현한 클래스들입니다.
 > - SectionBase란 부모 클래스를 상속받으며, 각 기능에 따라 파생됩니다.
 
 ## 2. SectionBase
