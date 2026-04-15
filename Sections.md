@@ -13,6 +13,8 @@
 
 ## 3. SelectionSection
 
+<img src="https://github.com/user-attachments/assets/19e853b9-b8fe-43e3-960c-e84bb0ad654d" width="640" height="360"/>
+
 > 모드 전환 버튼과 스테이지 선택 보드를 관리하는 Section입니다. 
 
 - `InitRoomMessage` 메세지의 IsHostPlayer 값에 따라, Section의 조작 권한을 구분합니다.
@@ -30,6 +32,8 @@
 
 ## 4. ButtonSection
 
+<img src="https://github.com/user-attachments/assets/19e853b9-b8fe-43e3-960c-e84bb0ad654d" width="640" height="360"/>
+
 > 준비 버튼 또는 시작 버튼을 관리하는 Section입니다.
 
 - `InitRoomMessage` 메세지의 IsHostPlayer 값에 따라, 활성화할 버튼을 식별합니다.
@@ -41,6 +45,8 @@
 - 시작 버튼에 **Stage 씬을 로드**하는 이벤트 핸들러를 등록합니다.
 
 ## 5. CodeSection
+
+<img src="https://github.com/user-attachments/assets/19e853b9-b8fe-43e3-960c-e84bb0ad654d" width="640" height="360"/>
 
 > 참가자들에게 현재 세션의 코드를 공유하는 Section입니다.
 
