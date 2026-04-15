@@ -27,7 +27,6 @@
     - [[RoomMember]]
     - [[RoomDisconnector]]
     - [[PointSwapper]]
-    - [[UI 요소들]]
 3. [[UI 구성|Room_UI]]
     - [[Sections]]
     - [[MemberCard]]
