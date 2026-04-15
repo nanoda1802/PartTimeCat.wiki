@@ -26,7 +26,7 @@
 - 신규 멤버의 아바타 스폰 + MemberPoint에 해당 아바타 오브젝트 캐싱
 - RoomStatus 객체의 Members 배열에 ClientId 기록 (세션 상태 갱신)
 
-### 연결 해제 멤버 관리 Host Only
+### 기존 멤버 제거 Host Only
 
 - NetworkManager의 OnConnectionEvent 에서 이벤트 타입이 `ClientDisconnected`인 경우 작동
 - RoomStatus 객체의 Members 배열에서 대상 멤버의 정보 제거 (세션 상태 갱신)
