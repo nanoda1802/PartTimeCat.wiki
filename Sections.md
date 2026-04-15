@@ -12,8 +12,7 @@
 	- 만약 Section이 추가 또는 제거되더라도 **기존 RoomView 로직엔 영향을 주지 않기 위함**입니다.
 
 ## 3. SelectionSection
-
-<img src="https://github.com/user-attachments/assets/19e853b9-b8fe-43e3-960c-e84bb0ad654d" width="640" height="360"/>
+<img width="490" height="349" alt="Image" src="https://github.com/user-attachments/assets/1ed8bcb7-ea45-4dfe-89bc-12de78a7e302" />
 
 > 모드 전환 버튼과 스테이지 선택 보드를 관리하는 Section입니다. 
 
