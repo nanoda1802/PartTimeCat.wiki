@@ -44,8 +44,7 @@
 - 시작 버튼에 **Stage 씬을 로드**하는 이벤트 핸들러를 등록합니다.
 
 ## 5. CodeSection
-
-<img src="https://github.com/user-attachments/assets/19e853b9-b8fe-43e3-960c-e84bb0ad654d" width="640" height="360"/>
+<img width="948" height="139" alt="Image" src="https://github.com/user-attachments/assets/bb2c7227-31f1-4116-a535-93857ba0671f" />
 
 > 참가자들에게 현재 세션의 코드를 공유하는 Section입니다.
 
