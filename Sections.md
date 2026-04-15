@@ -12,7 +12,7 @@
 	- 만약 Section이 추가 또는 제거되더라도 **기존 RoomView 로직엔 영향을 주지 않기 위함**입니다.
 
 ## 3. SelectionSection
-<img width="490" height="349" alt="Image" src="https://github.com/user-attachments/assets/1ed8bcb7-ea45-4dfe-89bc-12de78a7e302" />
+<img width="245" height="174" alt="Image" src="https://github.com/user-attachments/assets/1ed8bcb7-ea45-4dfe-89bc-12de78a7e302" />
 
 > 모드 전환 버튼과 스테이지 선택 보드를 관리하는 Section입니다. 
 
@@ -30,8 +30,7 @@
 - `SelectStageRespond` 메세지를 받아 시각 정보에 반영합니다.
 
 ## 4. ButtonSection
-
-<img src="https://github.com/user-attachments/assets/19e853b9-b8fe-43e3-960c-e84bb0ad654d" width="640" height="360"/>
+<img width="212" height="90" alt="Image" src="https://github.com/user-attachments/assets/276ece61-3a52-42c1-ba40-e99dbfce5853" />
 
 > 준비 버튼 또는 시작 버튼을 관리하는 Section입니다.
 
@@ -44,7 +43,7 @@
 - 시작 버튼에 **Stage 씬을 로드**하는 이벤트 핸들러를 등록합니다.
 
 ## 5. CodeSection
-<img width="948" height="139" alt="Image" src="https://github.com/user-attachments/assets/bb2c7227-31f1-4116-a535-93857ba0671f" />
+<img width="474" height="69" alt="Image" src="https://github.com/user-attachments/assets/bb2c7227-31f1-4116-a535-93857ba0671f" />
 
 > 참가자들에게 현재 세션의 코드를 공유하는 Section입니다.
 
