@@ -26,6 +26,6 @@
 	- 활성화 시 풀에서 Get해오고, 비활성화 시 풀에 Release 합니다.
 - 현재 활성화된 MemberCard 들은 캐싱해두고, 비활성화 시 캐싱 해제합니다.
 	- 멤버의 **ClientId를 key**로, **MemberCard 인스턴스들을 value**로 하는 Dictionary 필드
-- 모든 갱신 로직은 수신된 **메세지에 반응**하는 방식으로 구현했습니다. 
-	- `ShowMemberCardMessage`, `HideMemberCardMessage`, `MoveMemberCardMessage`, `UpdateMemberNameMessage` 등등
+- 모든 갱신 로직은 RoomView가 수신한 **메세지에 반응**하는 방식으로 구현했습니다. 
+	- 예를 들어, `MoveMemberCardMessage`를 받으면 메세지의 MemberId와 NewPos를 참고해 MemberCard의 위치를 조정합니다.
 - 만약 RoomView가 비활성화되는 경우, 현재 활성화된 모든 MemberCard를 비활성화합니다.
