@@ -39,7 +39,7 @@
 	- NetworkBehaviour의 OnNetworkSpawn 활용 
 	- 네트워크 접속 및 상태 데이터 동기화가 완료된 안전한 시점
 - 초기 데이터들이 할당된 `InitRoomMessage` 발송
-- 메세지 수신한 RoomView의 UI 요소들이 각자 view value를 초기화
+- 메세지 수신한 RoomView의 UI 요소들이 각자의 시각 정보를 초기화
 
 ### 모드 전환 (Host Only)
 - `SwitchModeRequest` 메세지 수신 시 작동
@@ -57,7 +57,7 @@
 - `NetworkVariable`들의 OnValueChanged 활용
 	- Host 쪽에서 값이 수정되면, Client 쪽에서 해당 이벤트 작동
 - 갱신된 프로퍼티에 따라 `SwitchModeRespond` 또는 `SelectStageRespond` 메세지 발송
-- 메세지 수신한 RoomView의 UI 요소들이 각자 view value를 갱신
+- 메세지 수신한 RoomView의 UI 요소들이 각자의 시각 정보를 갱신
 
 > [!CAUTION]
 > - 모든 상태 갱신 로직은 기존 값과 같은 경우에 대한 방어 코드를 포함합니다. (불필요한 대역폭 소모 방지)
