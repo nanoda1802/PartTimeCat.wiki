@@ -1,8 +1,10 @@
 ## 1. 요약
 
+<img width="641" height="59" alt="Image" src="https://github.com/user-attachments/assets/2c2fae0b-7fe2-4c2f-b4c3-064c03123d8f" />
+
 > [!NOTE] 
-> - RoomView에 속한 하위 UI 그룹들을 구현한 클래스입니다.
-> - SectionBase란 부모 클래스를 상속받으며, 각 기능에 따라 파생됩니다.
+> - 세션 **참여자들의 상태와 정보를 공유**하기 위한 클래스입니다.
+> - 세션 참가와 퇴장에 맞춰 활성화 / 비활성화됩니다.
 
 ## 2. 구현 사항
 
