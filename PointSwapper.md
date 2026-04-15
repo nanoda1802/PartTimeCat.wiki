@@ -1,5 +1,7 @@
 ## 1. 요약
 
+<img width="525" height="238" alt="Image" src="https://github.com/user-attachments/assets/6c97d401-2855-4ae3-a8a3-5891be1b486c" />
+
 > [!NOTE] 
 > - MemberSwap 기능에 관한 입력 시스템 및 로직을 관리하는 클래스입니다.
 > 	- `MemberSwap` : 멤버 아바타를 클릭/터치 후 포인터를 이동시켜 멤버 오브젝트의 위치를 변경하는 기능
