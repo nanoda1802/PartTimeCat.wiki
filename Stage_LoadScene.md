@@ -7,18 +7,18 @@
 
 ## 2. 스테이지의 장면 구성
 
-### 2-1. `Stage` 씬
+### 2-1. Stage 구성
 
-> 스테이지 전역에서 작동해야하는 컴포넌트로 구성
+> 스테이지 전역에서 작동해야하는 컴포넌트
 
 - `Cinemachine Brain` 담당의 Main Camera 오브젝트
 - EventSystem 오브젝트
 - StageScope 오브젝트 `LifetimeScope`
 - StageDisconnector 오브젝트
 
-### 2-2. `StageUi_*` 씬
+### 2-2. StageUi 구성
 
->4종의 캔버스 + 프레젠터 그룹로 구성
+> 4종의 캔버스 + 프레젠터 그룹
 
 - 각 캔버스는 Widget, Board, Pop, VirtualPad 용도로 구분
 - 각 프레젠터는 Board나 Pop 요소와 관련된 로직 보유
@@ -31,9 +31,9 @@
 >- **Pop :** 평상시엔 비활성화 상태고, 특정 시점 동안만 활성화되는 UI
 >- **Virtual Pad :** 모바일 조작용, `On-Screen`류 컴포넌트를 부착한 UI
 
-### 2-3. `Level_*` 씬
+### 2-3. Level 구성
 
-> 각 스테이지의 레벨 디자인 요소로 구성
+> 각 스테이지의 레벨 디자인 요소
 
 - **로직 관련**
 	- LevelScope 오브젝트 `LifetimeScope`
