@@ -16,7 +16,7 @@
 > **`RoomMemberPrefabHandler` 용도**
 > - NetworkObject의 스폰과 디스폰에는 기본적으로 Object의 `Instantiate`와 `Destroy` 메서드가 사용되도록 설정돼있습니다.
 > - Netcode에선 오브젝트 생성 및 파괴에 대한 커스텀이 필요한 경우, 자체 `PrefabHandler` 클래스를 제작해 등록하도록 제안하고 있습니다.
-> - 제 프로젝트에선 생성될 멤버 오브젝트가 **RoomScope의 의존성을 주입**받는 과정이 필요했기 때문에 적용했습니다.
+> - 생성될 멤버 오브젝트가 **RoomScope의 의존성을 주입**받는 과정이 필요했기 때문에 적용했습니다.
 
 ### 신규 멤버 등록 Host Only
 
