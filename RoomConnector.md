@@ -17,8 +17,8 @@
 - 현재는 Relay 서비스와의 연동을 `UniTask.Delay`로 시뮬레이션 중
 
 ### Host의 세션 초기화
-- 기준 씬 변경 : 네트워크 SceneManagement 통해 Room 씬 로드 → Client 유저는 세션 진입 시 씬 자동으로 Room 로드
-- 세션 상태 갱신 : RoomStatus의 Code 필드에 Relay 서비스에서 발급받은 룸 코드 기록
+- **기준 씬 변경 :** 네트워크 SceneManagement 통해 Room 씬 로드 → Client 유저는 세션 진입 시 씬 자동으로 Room 로드
+- **세션 상태 갱신 :** RoomStatus의 Code 필드에 Relay 서비스에서 발급받은 룸 코드 기록
 
 ### 세션 참가실패 케이스 관리
 - 실패 이벤트 발생 시, DialogMessage 발송 → DialogPop 에서 메세지 기반으로 사유 피드백 
