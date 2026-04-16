@@ -12,16 +12,16 @@
 
 ## Home Scene
 1. [[장면 소개|Home_Intro]]
-2. [[주요 스크립트|Home_Scripts]]
     - [[HomeScope]]
+2. [[주요 스크립트|Home_Scripts]]
     - [[RoomConnector]]
     - [[HomeAvatar]]
     - [[HomeView]]
 
 ## Room Scene
 1. [[장면 소개|Room_Intro]]
-2. [[주요 스크립트|Room_Scripts]]
     - [[RoomScope]]
+2. [[주요 스크립트|Room_Scripts]]
     - [[RoomSyncer]]
     - [[RoomMemberSyncer]]
     - [[RoomMember]]
@@ -33,10 +33,20 @@
 
 ## Stage Scene
 1. [[장면 소개]]
+    - [[StageScope]]
+    - [[LevelScope]]
 2. [[주요 스크립트]]
-    - [[Scope]]
-    - [[Logic 요소]]
-    - [[View 요소]]
+    - [[StageHub]]
+    - [[RespawnHandler]]
+3. [[씬 로드 시퀀스]]
+4. [[스테이지 구성 요소]]
+    - [[Item]]
+    - [[Table]]
+    - [[Player]]
+5. [[UI 구성]]
+    - [[Board]]
+    - [[Widget]]
+    - [[Pop]]
 
 ## Result Scene
 1. [[장면 소개]]
