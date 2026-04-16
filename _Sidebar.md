@@ -32,7 +32,7 @@
     - [[MemberCard]]
 
 ## Stage Scene
-1. [[장면 소개]]
+1. [[장면 소개|Stage_Intro]]
     - [[StageScope]]
     - [[LevelScope]]
 2. [[주요 스크립트]]
@@ -60,7 +60,7 @@
     - [[Pop]]
 
 ## Result Scene
-1. [[장면 소개]]
+1. [[장면 소개|Result_Intro]]
 2. [[주요 스크립트]]
     - [[Scope]]
     - [[Logic 요소]]
