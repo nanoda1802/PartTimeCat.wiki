@@ -35,7 +35,7 @@
 1. [[장면 소개|Stage_Intro]]
     - [[StageScope]]
     - [[StageHub]]
-2. [[씬 로드 시퀀스]]
+2. [[씬 로드 시퀀스|Stage_LoadScene]]
 3. [[스테이지 구성 요소]]
     - [[Item]]
         - [[Ingredient]]
