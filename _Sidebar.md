@@ -36,6 +36,8 @@
     - [[StageScope]]
     - [[StageHub]]
 2. [[씬 로드 시퀀스|Stage_LoadScene]]
+    - [[StageInitiator]]
+    - [[LevelInitiator]]
 3. [[스테이지 구성 요소]]
     - [[Item]]
         - [[Ingredient]]
