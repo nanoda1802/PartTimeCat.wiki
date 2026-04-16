@@ -51,7 +51,7 @@
 	- 스테이지 테마에 맞게 조정된 `Directional Light`
 		- Light Baking 위해 지형지물과 같은 씬에 배치 (추가 예정)
 	- Env 오브젝트 (스테이지의 배경 역할) 
-	- Grid 오브젝트 (자식으로 3종의 `Tilemap` 보유)
+	- Grid 오브젝트 (자식으로 3종의 `Tilemap` 관리)
 		- Tables : 테이블 오브젝트들 배치 (플레이어 상호작용 대상)
 		- Props : 스테이지의 지형 오브젝트들 배치
 		- Colliders : 단순화된 충돌 영역 오브젝트들 배치
