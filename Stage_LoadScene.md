@@ -9,7 +9,11 @@
 
 ## 2. 스테이지의 장면 구성
 
-### 2-1. Stage 구성
+- **Stage 씬 :** 기본 Active 장면, 전역 로직이나 관리자 오브젝트 등으로 구성
+- **StageUi 씬 :** 스테이지의 View 요소들이 동작하는 장면, `StageUi_Comp`와 `StageUi_Coop` 두 종류
+- **Level 씬 :** 스테이지의 레벨 디자인 요소들이 배치된 장면, `Level_{Mode}_{Id}` 형태로 작명
+
+## 3. Stage 씬
 
 > 스테이지 전역에서 작동해야하는 컴포넌트
 
@@ -18,7 +22,7 @@
 - StageScope 오브젝트 `LifetimeScope`
 - StageDisconnector 오브젝트
 
-### 2-2. StageUi 구성
+## 4. StageUi 씬
 
 > 4종의 캔버스 + 프레젠터 그룹
 
@@ -33,7 +37,7 @@
 >- **Pop :** 평상시엔 비활성화 상태고, 특정 시점 동안만 활성화되는 UI
 >- **Virtual Pad :** 모바일 조작용, `On-Screen`류 컴포넌트를 부착한 UI
 
-### 2-3. Level 구성
+## 5. Level 씬
 
 > 각 스테이지의 레벨 디자인 요소
 
