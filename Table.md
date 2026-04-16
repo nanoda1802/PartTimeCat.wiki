@@ -12,7 +12,7 @@
 
 > [!NOTE]
 > - 아이템을 **올려놓거나 Place**, 올려진 아이템을 **가져가는 Displace** 상호작용입니다.
-> - IPlacable 인터페이스를 기반으로, 필요한 Table 클래스에 구현합니다.
+> - IPlacable 인터페이스를 Table 클래스에 구현합니다.
 > - 아이템을 부착/탈착하는 동작은 `AttachableSlot`과 연계해 구현합니다.
 
 > **`AttachableSlot`**
@@ -67,7 +67,7 @@ public interface IPlacable
 
 > [!NOTE]
 > - 유저의 `Press Input`에 트리거되는 **단발성 상호작용**입니다.
-> - IContactable 인터페이스를 기반으로, 필요한 Table 클래스에 구현합니다.
+> - IContactable 인터페이스를 Table 클래스에 구현합니다.
 
 ### 3-1. IContactable
 
@@ -113,7 +113,7 @@ public interface IContactable
 
 > [!NOTE]
 > - 유저의 `Hold Input`에 트리거되는 **연속성 상호작용**입니다.
-> - IInteractable 인터페이스를 기반으로, 필요한 Table 클래스에 구현합니다.
+> - IInteractable 인터페이스를 Table 클래스에 구현합니다.
 > - 상호작용의 진행도는 `ProgressBar Widget` UI와 연계해 피드백합니다.
 
 ### 4-1. IInteractable
