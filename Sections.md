@@ -19,14 +19,14 @@
 - `InitRoomMessage` 메세지의 IsHostPlayer 값에 따라, Section의 조작 권한을 구분합니다.
 	- Host 플레이어만 모드나 스테이지를 조정할 수 있습니다.
 - 현재 모드에 따라 Section의 테마 색상을 전환합니다.
-- `SwitchModeRequest` 메세지를 발송해 모드 전환 로직을 발동합니다.
+- `SwitchModeRequest` 메세지를 발송해 모드 전환 로직을 촉발합니다.
 - `SwitchModeRespond` 메세지를 받아 시각 정보에 반영합니다.
 
 ### StageThumbnailBoard
 
 - SelectionSection의 하위요소로, 선택된 스테이지의 섬네일을 표현합니다. 
 - **스와이프 조작** 또는 **버튼 입력**을 통해 스테이지를 변경하는 기능을 제공합니다.
-- `SelectStageRequest` 메세지를 발송해 스테이지 변경 로직을 발동합니다.
+- `SelectStageRequest` 메세지를 발송해 스테이지 변경 로직을 촉발합니다.
 - `SelectStageRespond` 메세지를 받아 시각 정보에 반영합니다.
 
 ## 4. ButtonSection
