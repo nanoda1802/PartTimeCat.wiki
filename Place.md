@@ -1,1 +1,1 @@
-IPlacable PlacementBroker 각 테이블 설명 넣기
+IPlacable PlacementBroker 테이블 예시
