@@ -1,6 +1,6 @@
 ## 1. 요약
 
-순서도 이미지
+<img width="498" height="253" alt="Image" src="https://github.com/user-attachments/assets/094cbd70-6993-4f22-94dc-5c0c9b637f73" />
 
 > [!NOTE]
 > - 스테이지를 구성하는 세 개의 **씬들을 순차적으로 로드**하는 클래스입니다.
