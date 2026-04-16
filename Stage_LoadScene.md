@@ -3,7 +3,7 @@
 > [!NOTE] 
 > - 스테이지의 **복합 씬들이 순차적으로 로드되는 과정**을 설명한 문서입니다.
 > - **StageInitiator :** `Stage` 씬이 로드되면, RoomStatus를 바탕으로, 적절한 `StageUI_*` 씬과 `Level_*` 씬을 Additive로 로드합니다.
-> - **LevelInitiator :** Level 씬이 로드되면, StageData와 RoomStatus를 바탕으로, 적절한 위치에 플레이어 오브젝트를 스폰합니다.
+> - **LevelInitiator :** `Level` 씬이 로드되면, StageData와 RoomStatus를 바탕으로, 적절한 위치에 플레이어 오브젝트를 스폰합니다.
 
 ## 2. 스테이지의 장면 구성
 
