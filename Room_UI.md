@@ -1,5 +1,7 @@
 ## 1. 요약
 
+<img src="https://github.com/user-attachments/assets/35f21fc9-bb0d-496b-90e7-4b462e7b8717" width="640" height="360"/>
+
 > [!NOTE] 
 > - Room 씬의 핵심 UI 요소들을 설명하는 문서입니다.
 > - 통합 관리 객체인 **RoomView**, 정적 UI 요소인 **Section** 들과, 동적 UI 요소인 **MemberCard**로 구성돼있습니다.
