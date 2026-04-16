@@ -23,3 +23,10 @@
 ### 세션 참가실패 케이스 관리
 - 실패 이벤트 발생 시, DialogMessage 발송 → DialogPop 에서 메세지 기반으로 사유 피드백 
 - `NetworkManager.OnConnectionEvent`와 `NetworkManager.DisconnectReason` 활용
+
+> **`ApprovalManager`**
+> - 세션 상황에 따라 Client의 접속 허가를 점검하는 클래스입니다.
+> 	- 참가자 수 제한, 중복 ClientId 검증 등등
+> 	- NetworkManager의 ConnectionApprovalCallback 활용
+> - Host 인스턴스에서만 작동합니다.
+> - 만약 참가가 거부되는 경우 DisconnectReason에 사유 텍스트를 할당합니다.
