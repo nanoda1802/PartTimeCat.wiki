@@ -34,7 +34,6 @@
 ## Stage Scene
 1. [[장면 소개|Stage_Intro]]
     - [[StageScope]]
-    - [[LevelScope]]
 2. [[주요 스크립트]]
     - [[StageHub]]
     - [[RespawnHandler]]
