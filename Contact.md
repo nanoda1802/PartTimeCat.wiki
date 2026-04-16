@@ -1,1 +1,1 @@
-Contact IContactable ContactBroker 각 테이블 설명
+Contact IContactable ContactBroker 테이블 예시
