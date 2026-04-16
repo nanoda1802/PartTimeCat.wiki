@@ -41,17 +41,19 @@
 
 > 각 스테이지의 레벨 디자인 요소
 
-- **로직 관련**
-	- LevelScope 오브젝트 `LifetimeScope`
-	- 오브젝트 풀링 담당 오브젝트 `ItemProvider<T>`
-	- 플레이어 스폰 포인트 오브젝트들 (단순 `Transform`)
+### 로직 관련
 
-- **지형지물**
-	- 레벨 디자인에 맞게 조정된 `Cinemachine Camera` 오브젝트
-	- 스테이지 테마에 맞게 조정된 `Directional Light`
-		- Light Baking 위해 지형지물과 같은 씬에 배치 (추가 예정)
-	- Env 오브젝트 (스테이지의 배경 역할) 
-	- Grid 오브젝트 (자식으로 3종의 `Tilemap` 관리)
-		- Tables : 테이블 오브젝트들 배치 (플레이어 상호작용 대상)
-		- Props : 스테이지의 지형 오브젝트들 배치
-		- Colliders : 단순화된 충돌 영역 오브젝트들 배치
+- LevelScope 오브젝트 `LifetimeScope`
+- 오브젝트 풀링 담당 오브젝트 `ItemProvider<T>`
+- 플레이어 스폰 포인트 오브젝트들 (단순 `Transform`)
+
+### 지형지물
+
+- **카메라 :** 레벨 디자인에 맞게 조정된 `Cinemachine Camera`
+- **빛 :** 스테이지 테마에 맞게 조정된 `Directional Light`
+	- Light Baking 위해 지형지물과 같은 씬에 배치 (추가 예정)	
+- **배경 :** Env
+- **격자 :** Grid (자식으로 3종의 `Tilemap` 관리)
+	- Tables : 테이블 오브젝트들 배치 (플레이어 상호작용 대상)
+	- Props : 스테이지의 지형 오브젝트들 배치
+	- Colliders : 단순화된 충돌 영역 오브젝트들 배치
