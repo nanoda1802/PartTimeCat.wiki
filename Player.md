@@ -1,0 +1,1 @@
+PlayerScope PlayerSyncer 얘기 넣기
