@@ -21,6 +21,6 @@
 	- SettingsAction, LeaveAction
 
 - **`MessageBroker<T>` :** 스크립트 간 주고 받을 메세지들의 중개자
-	- 스테이지 제어 : StartStageMessage, EndStageMessage
-	- 스테이지 시스템 : ScoreMessage, AddOrderMessage, RemoveOrderMessage, TimerMessage, PlayerDespawnMessage
-	- StageHub 관련 : HubCallMessage, IPlacable, IProvider, OrderPresenter, ScorePresenter, CuePresenter 
+	- **스테이지 제어 :** StartStageMessage, EndStageMessage
+	- **스테이지 시스템 :** ScoreMessage, AddOrderMessage, RemoveOrderMessage, TimerMessage, PlayerDespawnMessage
+	- **StageHub 관련 :** HubCallMessage, IPlacable, IProvider, OrderPresenter, ScorePresenter, CuePresenter 
