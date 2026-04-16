@@ -96,3 +96,22 @@ public interface IIngredientHolder
 - **Hold :** 실제 보관 로직 구현
 - **ClearHolder :** 보관 중인 내용물 초기화
 	- beClean → 내용물 초기화 후 Holder를 더럽힐지 결정하는 매개변수
+
+## 5. `ItemProvider<T>`
+
+> [!NOTE]
+> - 아이템 3종의 **네트워크 환경 오브젝트 풀링**을 담당하는 IProvider 구현체입니다.
+> - 제너릭 제약으로 `where T : Carriable` 설정이 돼있습니다.
+
+### Network Object Pool
+
+- 여타 IProvider 구현체들과 달리 NetworkBehaviour를 상속받습니다.
+	- 다루는 NetworkObject들이 통신 기능을 필요로 하기 때문입니다.
+	- NetworkObject의 생성과 파괴는 세션에 참여된 상태여야 유효하게 동작합니다.
+- T의 실제 타입에 따라 별도의 `NetworkPrefabInstanceHandler` 객체를 관리합니다.
+	- ItemProvider의 네트워크 연결이 시작될 때 PrefabHandler를 등록하고, 해제될 때 PrefabHandler를 해제합니다.
+
+> **`NetworkPrefabInstanceHandler` 용도**
+> - NetworkObject의 스폰과 디스폰에는 기본적으로 Object의 `Instantiate`와 `Destroy` 메서드가 사용되도록 설정돼있습니다.
+> - Netcode에선 오브젝트 생성 및 파괴에 대한 커스텀이 필요한 경우, 자체 `PrefabHandler` 클래스를 제작해 등록하도록 제안하고 있습니다.
+> - 아이템 오브젝트들이 매번 **생성/파괴 되는 것을 방지**하고, **Pool 기반으로 Get/Release 되도록** 커스텀했습니다.
