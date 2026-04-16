@@ -52,9 +52,6 @@
         - [[Behaviour]]
 4. [[UI 구성]]
     - [[Board]]
-        - [[Timer]]
-        - [[Score]]
-        - [[Order]]
     - [[Widget]]
     - [[Pop]]
 
