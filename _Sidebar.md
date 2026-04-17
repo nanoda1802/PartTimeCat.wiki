@@ -54,10 +54,6 @@
 
 ## Result Scene
 1. [[장면 소개|Result_Intro]]
-2. [[주요 스크립트]]
-    - [[Scope]]
-    - [[Logic 요소]]
-    - [[View 요소]]
 
 ## Assets
 - [[사용된 애셋]]
