@@ -8,6 +8,7 @@
 
 ## System
 1. [[플레이 루프]]
+    - [[SceneChanger]]
 2. [[스크립트 구조]]
 
 ## Home Scene
