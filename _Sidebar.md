@@ -51,7 +51,6 @@
 4. [[UI 구성]]
     - [[Board]]
     - [[Widget]]
-    - [[Pop]]
 
 ## Result Scene
 1. [[장면 소개|Result_Intro]]
