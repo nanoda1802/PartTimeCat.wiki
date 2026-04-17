@@ -1,6 +1,6 @@
 ## 1. 요약
 
-사진
+<img width="600" height="160" alt="Image" src="https://github.com/user-attachments/assets/5fc9fd3b-557d-4094-a354-fa0d65ca285b" />
 
 > [!NOTE]
 > - 스테이지의 **정보판** 역할을 하는 View 요소들입니다.
@@ -39,7 +39,6 @@
 
 ## 3. Timer 구성
 
-사진
 ### 3-1. TimerBoard
 
 ```cs
@@ -69,8 +68,6 @@ public struct TimerMessage // [예시]
 > - 각 클라이언트는 NetworkManager의 **ServerTime을 활용**해 자체적으로 시간을 갱신합니다. (세션의 모든 환경에서 동일한 표준 시간)
 
 ## 4. Order 구성
-
-사진
 
 ### 4-1. OrderBoard
 
@@ -145,8 +142,6 @@ public struct RemoveOrderMessage : ITeamMessage, INetworkSerializable
 - 플레이어가 제출에 성공할 때마다, 주문 처리수를 갱신합니다. `DeliveredOrders`
 
 ## 5. Score 구성
-
-사진
 
 ### 5-1. ScoreBoard
 
