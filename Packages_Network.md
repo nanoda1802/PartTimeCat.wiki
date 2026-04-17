@@ -13,5 +13,5 @@
 ### <a href="https://docs.unity3d.com/Packages/com.unity.multiplayer.playmode@2.0/manual/index.html" target="_blank">Multiplayer Play Mode</a>
 
 - 에디터 환경에서의 네트워크 기능 테스트를 지원하는 패키지 (NetCode 연계)
-- 기존의 프로젝트 클론(PararellSync 등) 방식과 달리 추가 용량을 차지하지 않음 → 개발 환경 최적화
+- 기존의 프로젝트 클론(PararellSync 등) 방식에 비해 클론 파일의 크기가 작음 → 개발 환경 최적화
 - 단일 에디터 내에서 가상 플레이어별 Hierarchy, Inspector, Console 창을 독립적으로 확인 가능 → 디버깅 효율 향상
