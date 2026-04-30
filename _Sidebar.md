@@ -6,10 +6,6 @@
 2. [[오픈소스 패키지|Packages_External]]
 3. [[유니티 패키지|Packages_UnityRegistry]]
 
-## System
-1. [[플레이 루프]]
-2. [[스크립트 구조]]
-
 ## Home Scene
 1. [[장면 소개|Home_Intro]]
     - [[HomeScope]]
