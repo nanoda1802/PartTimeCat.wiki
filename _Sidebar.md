@@ -8,13 +8,11 @@
 
 ## System
 1. [[플레이 루프]]
-    - [[SceneChanger]]
 2. [[스크립트 구조]]
 
 ## Home Scene
 1. [[장면 소개|Home_Intro]]
     - [[HomeScope]]
-2. [[주요 스크립트|Home_Scripts]]
     - [[RoomConnector]]
     - [[HomeAvatar]]
     - [[HomeView]]
@@ -22,7 +20,6 @@
 ## Room Scene
 1. [[장면 소개|Room_Intro]]
     - [[RoomScope]]
-2. [[주요 스크립트|Room_Scripts]]
     - [[RoomSyncer]]
     - [[RoomMemberSyncer]]
     - [[RoomMember]]
