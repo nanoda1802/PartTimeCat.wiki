@@ -1,1 +1,0 @@
-IPlacable PlacementBroker 테이블 예시
