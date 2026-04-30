@@ -53,7 +53,7 @@
 
 ## 5. Stage Scene
 
-<img width="629" height="276" alt="Image" src="https://github.com/user-attachments/assets/81d61490-1aa3-4f43-bfb3-30f531425a58" />
+<img width="310" height="125" alt="Image" src="https://github.com/user-attachments/assets/81d61490-1aa3-4f43-bfb3-30f531425a58" />
 
 > [!NOTE]
 > - 플레이어가 게임의 **핵심 콘텐츠**를 경험하는 씬입니다.
