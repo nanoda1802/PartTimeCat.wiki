@@ -14,6 +14,8 @@
 
 ## 3. Home Scene
 
+<img src="https://github.com/user-attachments/assets/19e853b9-b8fe-43e3-960c-e84bb0ad654d" width="320" height="180"/>
+
 > [!NOTE]
 > - 프로젝트의 **Entry Scene**이자 네트워크 **세션 진입점**입니다.
 > - 방 생성(Host) 또는 참가(Client)를 통해 Room 씬으로 이동합니다.
@@ -29,6 +31,8 @@
 ---
 
 ## 4. Room Scene
+
+<img src="https://github.com/user-attachments/assets/35f21fc9-bb0d-496b-90e7-4b462e7b8717" width="320" height="180"/>
 
 > [!NOTE]
 > - 스테이지 진입 전 **대기실** 역할을 담당합니다.
@@ -48,6 +52,8 @@
 ---
 
 ## 5. Stage Scene
+
+<img width="629" height="276" alt="Image" src="https://github.com/user-attachments/assets/81d61490-1aa3-4f43-bfb3-30f531425a58" />
 
 > [!NOTE]
 > - 플레이어가 게임의 **핵심 콘텐츠**를 경험하는 씬입니다.
