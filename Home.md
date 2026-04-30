@@ -1,9 +1,7 @@
 ## 2. 씬 구성 개요
 
 > [!NOTE]
-> - CatAway는 멀티플레이 기반의 협동/경쟁형 요리 액션 게임입니다.
 > - 씬은 **Home → Room → Stage → Result** 순서로 진행됩니다.
-> - 네트워크 세션은 Netcode for GameObjects 기반으로 동작하며, 의존성 관리는 VContainer를 활용합니다.
 
 | 씬 | 역할 |
 |---|---|
