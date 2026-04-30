@@ -36,7 +36,7 @@
 2. [[씬 로드 시퀀스|Stage_LoadScene]]
     - [[StageInitiator]]
     - [[LevelInitiator]]
-3. [[상호작용 객체]]
+3. 상호작용 객체
     - [[Item]]
         - [[Ingredient]]
         - [[Plate]]
@@ -45,7 +45,7 @@
     - [[Player]]
         - [[Status]]
         - [[Behaviour]]
-4. [[UI 구성]]
+4. UI 구성
     - [[Board]]
     - [[Widget]]
 
