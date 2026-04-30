@@ -1,11 +1,10 @@
 ## 1. 소개
 
-- CatAway는 고양이들이 협동/경쟁하며, 밀려오는 주문들을 해결하는 게임입니다.
+- CatAway는 고양이들이 협동/경쟁하며, 밀려오는 주문들을 해결하는 게임입니다. [[(시연영상)|https://youtu.be/QJgOymDuUTg?si=2h6Cw5acFyYJo6Mg]]
 - Unity 엔진으로 제작했으며, Netcode for GameObjects 라이브러리를 기반으로 멀티플레이를 제공합니다.
 - [[네트워크 관련 라이브러리들|Packages_Network]]과, [[유니티 친화적인 오픈소스들|Packages_External]]을 실습하기 위한 개인 프로젝트입니다.
     - 주요 라이브러리로 VContainer, MessagePipe, UniTask, PrimeTween 등이 있습니다.
 - PC와 Android 환경에서 플레이 가능합니다.
-
 
 ## 2. 플레이루프
 
