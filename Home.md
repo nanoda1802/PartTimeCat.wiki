@@ -1,6 +1,7 @@
 ## 1. 소개
 
 [![시연영상](http://img.youtube.com/vi/QJgOymDuUTg/0.jpg)](https://youtu.be/QJgOymDuUTg)
+> 상단의 섬네일 클릭 시 시연 영상의 유튜브 링크로 이동합니다.
 
 - CatAway는 고양이들이 협동/경쟁하며, 밀려오는 주문들을 해결하는 게임입니다.
 - Unity 엔진으로 제작했으며, Netcode for GameObjects 라이브러리를 기반으로 멀티플레이를 제공합니다.
